@@ -1,0 +1,36 @@
+{
+  "width": 128,
+  "height": 128,
+  "objects": [
+    {
+      "id": "demo-cube",
+      "kind": "cube",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": 1,
+      "color": [
+        0.2,
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "id": "demo-sphere",
+      "kind": "sphere",
+      "position": [
+        1.5,
+        0,
+        0
+      ],
+      "size": 0.7,
+      "color": [
+        0.8,
+        0.3,
+        0.2
+      ]
+    }
+  ]
+}

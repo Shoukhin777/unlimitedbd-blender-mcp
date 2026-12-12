@@ -1,0 +1,14 @@
+# UnlimitedBD Blender MCP
+
+> A local MCP bridge for bounded JSON scene validation and explicitly enabled Blender background scene creation.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Server](server.py)
+- [Core](core.py)
+- [Example](example.json)
+- [Protocol tests](test_protocol.py)
+
+Limits: Local stdio only. Read-only by default. Optional creation requires a trusted local Blender executable and dedicated operator-chosen directory. No arbitrary commands, Python, asset import, rendering, network services or GPU selection. Generated .blend files are local; failed jobs may leave an incomplete directory for operator inspection. Not an isolation sandbox or a hosted ChatGPT/Claude connector.

@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-blender-mcp",
+  "title": "UnlimitedBD Blender MCP",
+  "summary": "A local MCP bridge for bounded JSON scene validation and explicitly enabled Blender background scene creation.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+; Blender 5.3 for creation; MCP SDK 2.3.0",
+  "dependencies": [
+    "mcp==2.3.0"
+  ],
+  "interface": {
+    "kind": "mcp-stdio",
+    "example": "python server.py",
+    "inputs": "Validated JSON with dimensions and primitive object specs. The operator supplies creation configuration at startup.",
+    "outputs": "Validated scene plan, capability report or relative job ID and scene filename.",
+    "limitations": "Local stdio only. Read-only by default. Optional creation requires a trusted local Blender executable and dedicated operator-chosen directory. No arbitrary commands, Python, asset import, rendering, network services or GPU selection. Generated .blend files are local; failed jobs may leave an incomplete directory for operator inspection. Not an isolation sandbox or a hosted ChatGPT/Claude connector."
+  },
+  "source_files": [
+    "core.py",
+    "scene_spec.py",
+    "blender_scene.py",
+    "server.py"
+  ],
+  "test_files": [
+    "test_core.py",
+    "test_protocol.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "blender",
+    "mcp",
+    "model-context-protocol",
+    "3d",
+    "scene-builder",
+    "ai-agents",
+    "python",
+    "automation",
+    "open-source",
+    "unlimitedbd-labs"
+  ],
+  "hashtags": [
+    "#Blender",
+    "#Mcp",
+    "#ModelContextProtocol",
+    "#3d",
+    "#SceneBuilder",
+    "#AiAgents",
+    "#Python",
+    "#Automation",
+    "#OpenSource",
+    "#UnlimitedbdLabs"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "A local MCP bridge for bounded JSON scene validation and explicitly enabled Blender background scene creation. Local stdio only. Read-only by default. Optional creation requires a trusted local Blender executable and dedicated operator-chosen directory. No arbitrary commands, Python, asset import, rendering, network services or GPU selection. Generated .blend files are local; failed jobs may leave an incomplete directory for operator inspection. Not an isolation sandbox or a hosted ChatGPT/Claude connector.",
+  "metadata_format": "Custom discovery metadata; not execution authorization."
+}
